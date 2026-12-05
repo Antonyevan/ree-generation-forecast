@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-12-05T01:55:25.299608+00:00",
-  "live_data_fetched_at": "2026-12-05T01:42:42.558865+00:00",
-  "hours_since_live_fetch": 0.2,
+  "computed_at": "2026-12-05T10:54:49.564957+00:00",
+  "live_data_fetched_at": "2026-12-05T10:31:31.369683+00:00",
+  "hours_since_live_fetch": 0.4,
   "model_mae": 924.8,
   "baseline_mae": 449.7,
   "improvement_pct": -105.6,
