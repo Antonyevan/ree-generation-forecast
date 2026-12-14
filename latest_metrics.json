@@ -1,11 +1,11 @@
 {
-  "computed_at": "2026-12-13T13:56:06.452916+00:00",
-  "live_data_fetched_at": "2026-12-13T01:29:17.991575+00:00",
-  "hours_since_live_fetch": 12.4,
-  "model_mae": 875.8,
-  "baseline_mae": 744.1,
-  "improvement_pct": -17.7,
-  "win_rate_pct": 26.2,
+  "computed_at": "2026-12-14T05:08:54.640866+00:00",
+  "live_data_fetched_at": "2026-12-13T14:58:01.843004+00:00",
+  "hours_since_live_fetch": 14.2,
+  "model_mae": 884.2,
+  "baseline_mae": 726.6,
+  "improvement_pct": -21.7,
+  "win_rate_pct": 24.6,
   "anomaly_count": 2,
   "anomalies": [
     {
